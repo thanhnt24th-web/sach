@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paulo Coelho - Thư viện Tác phẩm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <!-- Navigation -->
+      <nav id="navbar" class="navbar">
+        <div class="container-custom nav-content">
+          <div class="flex items-center gap-12">
+            <a href="#" class="logo">
+              Paulo <span>Coelho</span>
+            </a>
+            <div class="nav-links">
+              <a href="#" class="nav-link">Bộ sưu tập</a>
+              <a href="#" class="nav-link">Tác giả</a>
+              <a href="#" class="nav-link">Tạp chí</a>
+              <a href="#" class="nav-link">Về chúng tôi</a>
+            </div>
+          </div>
+          
+          <div class="flex items-center gap-6">
+            <button class="p-2 hover:text-[#c5a059] transition-colors">
+              <i data-lucide="search" size="20"></i>
+            </button>
+            <button class="p-2 hover:text-[#c5a059] transition-colors relative">
+              <i data-lucide="shopping-bag" size="20"></i>
+              <span class="absolute top-0 right-0 w-4 h-4 bg-[#c5a059] text-white text-[10px] flex items-center justify-center rounded-full">2</span>
+            </button>
+            <button id="menu-toggle" class="md:hidden p-2">
+              <i data-lucide="menu" size="24"></i>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="mobile-menu">
+        <div class="flex justify-end">
+          <button id="menu-close">
+            <i data-lucide="x" size="32"></i>
+          </button>
+        </div>
+        <div class="mobile-menu-links">
+          <a href="#">Bộ sưu tập</a>
+          <a href="#">Tác giả</a>
+          <a href="#">Tạp chí</a>
+          <a href="#">Về chúng tôi</a>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <header class="hero">
+        <div class="hero-bg">
+          <img 
+            src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000&auto=format&fit=crop" 
+            alt="Library" 
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container-custom hero-content">
+          <div class="animate-fade-in-up">
+            <span class="hero-tagline">Khám phá tinh hoa tri thức</span>
+            <h1 class="hero-title">
+              Nơi Ngôn Từ <br />
+              <span>Trở Thành</span> Nghệ Thuật
+            </h1>
+            <p class="hero-desc">
+              Chúng tôi tuyển chọn những ấn bản giới hạn, những tác phẩm kinh điển được trình bày tinh xảo nhất dành cho những tâm hồn yêu sách.
+            </p>
+            <div class="btn-group">
+              <button class="btn-primary">
+                Xem bộ sưu tập <i data-lucide="arrow-right" size="18"></i>
+              </button>
+              <button class="btn-secondary">Tìm hiểu thêm</button>
+            </div>
+          </div>
+
+          <div class="hero-image-wrapper animate-fade-in delay-1">
+            <div class="book-card-main">
+              <img 
+                src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1000&auto=format&fit=crop" 
+                alt="Featured Book" 
+                referrerPolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Featured Categories -->
+      <section class="section-padding bg-white">
+        <div class="container-custom">
+          <div class="flex justify-between items-end mb-16">
+            <div>
+              <h2 class="section-title">Bộ Sưu Tập Đặc Biệt</h2>
+              <p style="color: rgba(26, 26, 26, 0.5);">Những chủ đề được quan tâm nhất trong tháng này</p>
+            </div>
+            <a href="#" class="hidden md:flex items-center gap-2" style="color: #c5a059; font-weight: 500; text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.875rem; text-decoration: none;">
+              Xem tất cả <i data-lucide="chevron-right" size="16"></i>
+            </a>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <div class="group relative h-96 overflow-hidden cursor-pointer" style="position: relative;">
+              <img src="https://images.unsplash.com/photo-1491841573634-28140fc7ced7?q=80&w=800&auto=format&fit=crop" alt="Văn Học" style="width: 100%; height: 100%; object-fit: cover;" referrerPolicy="no-referrer" />
+              <div style="position: absolute; inset: 0; background: rgba(26, 26, 26, 0.4);"></div>
+              <div style="position: absolute; bottom: 0; left: 0; padding: 2rem; color: white;">
+                <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 0.5rem;">Văn Học</h3>
+                <p style="font-size: 0.875rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.15em;">124 tác phẩm</p>
+              </div>
+            </div>
+            <div class="group relative h-96 overflow-hidden cursor-pointer" style="position: relative;">
+              <img src="https://images.unsplash.com/photo-1585336139118-132f7f215b2e?q=80&w=800&auto=format&fit=crop" alt="Truyện Tranh" style="width: 100%; height: 100%; object-fit: cover;" referrerPolicy="no-referrer" />
+              <div style="position: absolute; inset: 0; background: rgba(26, 26, 26, 0.4);"></div>
+              <div style="position: absolute; bottom: 0; left: 0; padding: 2rem; color: white;">
+                <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 0.5rem;">Truyện Tranh & Cổ Tích</h3>
+                <p style="font-size: 0.875rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.15em;">86 tác phẩm</p>
+              </div>
+            </div>
+            <div class="group relative h-96 overflow-hidden cursor-pointer" style="position: relative;">
+              <img src="https://images.unsplash.com/photo-1611974714024-4607a507e995?q=80&w=800&auto=format&fit=crop" alt="Kinh Tế" style="width: 100%; height: 100%; object-fit: cover;" referrerPolicy="no-referrer" />
+              <div style="position: absolute; inset: 0; background: rgba(26, 26, 26, 0.4);"></div>
+              <div style="position: absolute; bottom: 0; left: 0; padding: 2rem; color: white;">
+                <h3 style="font-family: var(--font-serif); font-size: 1.5rem; margin-bottom: 0.5rem;">Kinh Tế</h3>
+                <p style="font-size: 0.875rem; opacity: 0.8; text-transform: uppercase; letter-spacing: 0.15em;">52 tác phẩm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book Grid -->
+      <section class="section-padding">
+        <div class="container-custom">
+          <div class="section-title-wrapper">
+            <span class="section-tag">Sách mới về</span>
+            <h2 class="section-title">Tác Phẩm Chọn Lọc</h2>
+          </div>
+
+          <div class="book-grid">
+            <!-- Book 1 -->
+            <div class="book-item">
+              <div class="book-img-container">
+                <img src="https://images.unsplash.com/photo-1591696208162-a97b7417444c?q=80&w=800&auto=format&fit=crop" alt="Kinh Tế Học" referrerPolicy="no-referrer" />
+                <div class="add-to-cart">Thêm vào giỏ hàng</div>
+              </div>
+              <div class="book-info">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                  <span class="book-category">Kinh tế</span>
+                  <div style="display: flex; color: #c5a059;">
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                  </div>
+                </div>
+                <h3 class="book-name">Kinh Tế Học Cho Mọi Người</h3>
+                <p class="book-author">Ha-Joon Chang</p>
+                <p class="book-price">450.000đ</p>
+              </div>
+            </div>
+            <!-- Book 2 -->
+            <div class="book-item">
+              <div class="book-img-container">
+                <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?q=80&w=800&auto=format&fit=crop" alt="Siêu Anh Hùng" referrerPolicy="no-referrer" />
+                <div class="add-to-cart">Thêm vào giỏ hàng</div>
+              </div>
+              <div class="book-info">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                  <span class="book-category">Truyện tranh</span>
+                  <div style="display: flex; color: #c5a059;">
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                  </div>
+                </div>
+                <h3 class="book-name">Thế Giới Siêu Anh Hùng</h3>
+                <p class="book-author">Stan Lee</p>
+                <p class="book-price">1.200.000đ</p>
+              </div>
+            </div>
+            <!-- Book 3 -->
+            <div class="book-item">
+              <div class="book-img-container">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800&auto=format&fit=crop" alt="Nhiếp ảnh" referrerPolicy="no-referrer" />
+                <div class="add-to-cart">Thêm vào giỏ hàng</div>
+              </div>
+              <div class="book-info">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                  <span class="book-category">Nhiếp ảnh</span>
+                  <div style="display: flex; color: #c5a059;">
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                  </div>
+                </div>
+                <h3 class="book-name">Bản Giao Hưởng Của Ánh Sáng</h3>
+                <p class="book-author">Elena Rossi</p>
+                <p class="book-price">890.000đ</p>
+              </div>
+            </div>
+            <!-- Book 4 -->
+            <div class="book-item">
+              <div class="book-img-container">
+                <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=800&auto=format&fit=crop" alt="Truyện cổ tích" referrerPolicy="no-referrer" />
+                <div class="add-to-cart">Thêm vào giỏ hàng</div>
+              </div>
+              <div class="book-info">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                  <span class="book-category">Truyện cổ tích</span>
+                  <div style="display: flex; color: #c5a059;">
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                    <i data-lucide="star" size="10" fill="currentColor"></i>
+                  </div>
+                </div>
+                <h3 class="book-name">Nàng Tiên Cá & Truyện Cổ</h3>
+                <p class="book-author">Hans Christian Andersen</p>
+                <p class="book-price">650.000đ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote Section -->
+      <section class="quote-section">
+        <div class="container-custom">
+          <span class="quote-icon">"</span>
+          <blockquote class="quote-text">
+            Sách là những người bạn lặng lẽ nhất và kiên nhẫn nhất; chúng là những cố vấn sáng suốt nhất và những giáo viên nhẫn nại nhất.
+          </blockquote>
+          <cite class="quote-author">— Charles William Eliot</cite>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container-custom">
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <a href="#" class="logo">Paulo <span>Coelho</span></a>
+              <p>Nơi lưu giữ những hành trình tâm linh và những bài học cuộc sống qua từng trang sách của Paulo Coelho.</p>
+            </div>
+            
+            <div>
+              <h4 class="footer-title">Khám Phá</h4>
+              <div class="footer-links">
+                <a href="#" class="footer-link">Sách Mới</a>
+                <a href="#" class="footer-link">Bán Chạy</a>
+                <a href="#" class="footer-link">Ấn Bản Giới Hạn</a>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="footer-title">Hỗ Trợ</h4>
+              <div class="footer-links">
+                <a href="#" class="footer-link">Giao Hàng</a>
+                <a href="#" class="footer-link">Đổi Trả</a>
+                <a href="#" class="footer-link">Liên Hệ</a>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="footer-title">Cửa Hàng</h4>
+              <p style="font-size: 0.875rem; color: rgba(26, 26, 26, 0.6); line-height: 1.6;">
+                123 Đường Sách, Quận 1<br />
+                Thành phố Hồ Chí Minh
+              </p>
+            </div>
+          </div>
+          
+          <div class="footer-bottom">
+            <p>© 2026 Paulo Coelho. All rights reserved.</p>
+            <div style="display: flex; gap: 2rem;">
+              <a href="#" class="footer-link">Chính sách bảo mật</a>
+              <a href="#" class="footer-link">Điều khoản sử dụng</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Initialize Lucide icons
+      lucide.createIcons();
+
+      // Scroll effect
+      const navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      });
+
+      // Mobile menu logic
+      const menuToggle = document.getElementById('menu-toggle');
+      const menuClose = document.getElementById('menu-close');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.add('open');
+      });
+
+      menuClose.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+      });
+
+      // Close menu on link click
+      const mobileLinks = mobileMenu.querySelectorAll('a');
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.remove('open');
+        });
+      });
+    </script>
+  </body>
+</html>
+
